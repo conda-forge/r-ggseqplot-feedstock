@@ -3,7 +3,7 @@
 
 package:
   name: r-ggseqplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 58ec618215026cd8054953ab66cc7dd6f349b93058a902fcee6d23409e3b75ca
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
